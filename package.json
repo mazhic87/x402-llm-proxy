@@ -1,0 +1,63 @@
+{
+  "name": "x402-llm-proxy",
+  "version": "1.0.0",
+  "description": "Local OpenAI & Anthropic API proxy for Claude Code, Cursor, Cline, and OpenClaw — pay per call in Base USDC via HTTP x402 (zero credit card) or prepaid Base/Solana USDC key for full-strength Claude 5.5, GPT-6.2, and Gemini 4.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "x402-llm-proxy": "bin/cli.mjs"
+  },
+  "main": "./src/proxy.mjs",
+  "exports": {
+    ".": "./src/proxy.mjs",
+    "./models": "./src/models.mjs",
+    "./signer": "./src/x402-signer.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
+  "scripts": {
+    "start": "node bin/cli.mjs",
+    "test": "node test/selftest.mjs"
+  },
+  "dependencies": {
+    "viem": "^2.23.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "x402",
+    "llm-proxy",
+    "claude-code",
+    "cursor",
+    "cline",
+    "openclaw",
+    "openai-proxy",
+    "anthropic-proxy",
+    "claude-sonnet",
+    "claude-opus",
+    "gpt",
+    "gemini",
+    "base",
+    "solana",
+    "usdc",
+    "pay-per-call",
+    "no-credit-card",
+    "ai-agents"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mazhic87/x402-llm-proxy.git"
+  },
+  "homepage": "https://sage-x402-tools.sage-ibis.workers.dev",
+  "author": "mazhic87"
+}
