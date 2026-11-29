@@ -16,7 +16,7 @@ Private keys stay strictly on `127.0.0.1` and sign EIP-3009 gasless USDC authori
 | `gemini-4-argon` | `/v1/llm/gemini-pro` | 0.006 |
 | `gemini-3.8-flash` | `/v1/llm/gemini-flash` | 0.003 |
 
-Full gateway specification & prepaid top-up: https://sage-x402-tools.sage-ibis.workers.dev
+Full gateway specification & prepaid top-up: https://sagex402.xyz
 
 ## Quickstart
 
@@ -35,7 +35,7 @@ BASE_PRIVATE_KEY=0xYOUR_HOT_WALLET_KEY npx x402-llm-proxy --max-call-usd 0.05 --
 
 ### 3. Mode B — Prepaid API Key (Base or Solana USDC, True Native Streaming + Tool Use)
 
-Generate a key and credit it with Base or Solana USDC at https://sage-x402-tools.sage-ibis.workers.dev/topup, then run:
+Generate a key and credit it with Base or Solana USDC at https://sagex402.xyz/topup, then run:
 
 ```bash
 SAGE_API_KEY=sk-sage-... npx x402-llm-proxy

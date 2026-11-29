@@ -1,6 +1,6 @@
 {
   "name": "x402-llm-proxy",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Local OpenAI & Anthropic API proxy for Claude Code, Cursor, Cline, and OpenClaw — pay per call in Base USDC via HTTP x402 (zero credit card) or prepaid Base/Solana USDC key for full-strength Claude 5.5, GPT-6.2, and Gemini 4.",
   "type": "module",
   "license": "MIT",
@@ -58,6 +58,6 @@
     "type": "git",
     "url": "git+https://github.com/mazhic87/x402-llm-proxy.git"
   },
-  "homepage": "https://sage-x402-tools.sage-ibis.workers.dev",
+  "homepage": "https://sagex402.xyz",
   "author": "mazhic87"
 }

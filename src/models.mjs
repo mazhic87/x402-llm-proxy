@@ -1,4 +1,4 @@
-export const DEFAULT_UPSTREAM = "https://sage-x402-tools.sage-ibis.workers.dev";
+export const DEFAULT_UPSTREAM = "https://sagex402.xyz";
 
 export const MODEL_CATALOG = [
   {
